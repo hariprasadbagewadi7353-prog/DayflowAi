@@ -1,0 +1,6 @@
+{
+  "name": "DayFlow AI",
+  "description": "AI-powered personal productivity assistant that automatically extracts tasks, deadlines, and events from screenshots, PDFs, voice, and text.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
